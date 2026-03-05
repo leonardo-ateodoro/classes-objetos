@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparar Escolas SENAI </title>
+    <script src="comparar.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Comparar Escolas SENAI</h1>
+
+
+        <div class="Formulario ">
+            <h2>Insira os dados das Escolas:</h2>
+
+            <div class="escola">
+                <h3>Escola 1</h3>
+                <label for="codigo1">Código:</label>
+                <input type="number" id="codigo1" placeholder="Código da escola">
+                
+                <label for="cidade1">Cidade:</label>
+                <input type="text" id="cidade1" placeholder="Código da Escola">
+
+                <label for="anoConstrucao1">Ano de Construção: </label>
+                <input type="number" id="anoConstrucao1" placeholder="Ano de Construção" >
+
+                <label for="qtdeCursos1">Quantidade de Cursos:</label>
+                <input type="number" id="qtdeCursos1" placeholder="Quantidade de Cursos">
+            </div>
+
+
+            <div class="escola">
+                <h3>Escola 2</h3>
+                <label for="codigo2"> Código: </label>
+                <input type="number" id="codigo2" placeholder="Código da Escola">
+
+                <label for="cidade2">Cidade:</label>
+                <input type="text" id="cidade2" placeholder="Cidade da Escola">
+
+                <label for="anoConstrucao2"> Ano de Construção:</label>
+                <input type="number" id="anoConstrucao2" placeholder="Ano de Construção">
+
+                <label for="qtdeCursos2">Quantidade de Cursos:</label>
+                <input type="number" id="qtdeCursos2" placeholder="Quantidade de Cursos">
+
+       
+            </div>
+            <button onclick="gerarRelatorio()">Gerar Relatorio</button>
+            <button onclick="limparRelatorio()">Limpar Relatorio</button>
+
+        </div>
+        
+        <div class="relatorio" id="relatorio"> </div>
+
+    </div>
+    
+</body>
+</html>
